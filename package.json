@@ -1,0 +1,9 @@
+{
+  "name": "rfc-0012-output-gate-tracer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
